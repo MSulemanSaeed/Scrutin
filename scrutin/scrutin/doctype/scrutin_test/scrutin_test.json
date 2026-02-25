@@ -1,0 +1,104 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:title",
+ "creation": "2024-09-30 17:46:47.103197",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "title",
+  "test_questions",
+  "status",
+  "job_role",
+  "language",
+  "test_focus",
+  "test_format",
+  "description",
+  "level"
+ ],
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title",
+   "unique": 1
+  },
+  {
+   "fieldname": "test_questions",
+   "fieldtype": "Table",
+   "label": "Test Questions",
+   "options": "Scrutin Test Question"
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Published\nDraft"
+  },
+  {
+   "fieldname": "job_role",
+   "fieldtype": "Link",
+   "label": "Job Role",
+   "options": "Designation"
+  },
+  {
+   "fieldname": "language",
+   "fieldtype": "Link",
+   "label": "Language",
+   "options": "Language"
+  },
+  {
+   "fieldname": "test_format",
+   "fieldtype": "Select",
+   "label": "Test Format",
+   "options": "Multiple-choice\nCoding\nTyping\nQuestionnaire\nSimulation\u00a0\u00a0(0)"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Long Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "level",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Level",
+   "options": "Beginner\nIntermediate\nExpert",
+   "reqd": 1
+  },
+  {
+   "fieldname": "test_focus",
+   "fieldtype": "Table",
+   "label": "Test Focus",
+   "options": "Scrutin Test Focus Links"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-12-12 14:27:14.584443",
+ "modified_by": "Administrator",
+ "module": "Scrutin",
+ "name": "Scrutin Test",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "title"
+}

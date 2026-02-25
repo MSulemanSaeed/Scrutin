@@ -1,0 +1,68 @@
+[
+ {
+  "assessment_name": "Python Assessment",
+  "assessment_tests": [
+   {
+    "parent": "ju7mgf9ceg",
+    "parentfield": "assessment_tests",
+    "parenttype": "Scrutin Assessment",
+    "test": "36se65gll1",
+    "weight": "1"
+   },
+   {
+    "parent": "ju7mgf9ceg",
+    "parentfield": "assessment_tests",
+    "parenttype": "Scrutin Assessment",
+    "test": "f3988t64af",
+    "weight": "1"
+   },
+   {
+    "parent": "ju7mgf9ceg",
+    "parentfield": "assessment_tests",
+    "parenttype": "Scrutin Assessment",
+    "test": "k9o3uoe1ob",
+    "weight": "1"
+   }
+  ],
+  "company": "Infintrix (Demo)",
+  "custom_questions": [],
+  "docstatus": 0,
+  "doctype": "Scrutin Assessment",
+  "language": "en",
+  "modified": "2024-11-28 12:24:19.905918",
+  "name": "ju7mgf9ceg"
+ },
+ {
+  "assessment_name": "JavaScript Assessment",
+  "assessment_tests": [
+   {
+    "parent": "juocinh9un",
+    "parentfield": "assessment_tests",
+    "parenttype": "Scrutin Assessment",
+    "test": "k9o3uoe1ob",
+    "weight": "1"
+   },
+   {
+    "parent": "juocinh9un",
+    "parentfield": "assessment_tests",
+    "parenttype": "Scrutin Assessment",
+    "test": "f3988t64af",
+    "weight": "1"
+   },
+   {
+    "parent": "juocinh9un",
+    "parentfield": "assessment_tests",
+    "parenttype": "Scrutin Assessment",
+    "test": "36se65gll1",
+    "weight": "1"
+   }
+  ],
+  "company": "Infintrix",
+  "custom_questions": [],
+  "docstatus": 0,
+  "doctype": "Scrutin Assessment",
+  "language": "en",
+  "modified": "2024-11-28 12:25:21.026199",
+  "name": "juocinh9un"
+ }
+]
